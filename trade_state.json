@@ -6,15 +6,6 @@
   "bot_signal": {
     "XAU/USD": "WAIT"
   },
-  "open_deals": {
-    "00000000-7785-8f34-049b-4a520004511e": {
-      "epic": "GOLD",
-      "direction": "BUY",
-      "size": 3.22,
-      "level": 3671.56,
-      "stop": 3629.43,
-      "profit": 3755.91
-    }
-  },
-  "last_cash": 49996.69
+  "open_deals": {},
+  "last_cash": 49555.0
 }
