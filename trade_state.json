@@ -2,11 +2,9 @@
   "day": "2026-11-30",
   "start_balance": 49996.69,
   "trades_today": 1,
-  "entered": {
-    "XAU/USD": "BUY"
-  },
+  "entered": {},
   "bot_signal": {
-    "XAU/USD": "BUY"
+    "XAU/USD": "WAIT"
   },
   "open_deals": {
     "00000000-7785-8f34-049b-4a520004511e": {
