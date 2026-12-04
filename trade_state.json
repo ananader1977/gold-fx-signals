@@ -1,22 +1,13 @@
 {
-  "day": "2026-12-03",
-  "start_balance": 49555.0,
-  "trades_today": 1,
+  "day": "2026-12-04",
+  "start_balance": 49496.32,
+  "trades_today": 0,
   "entered": {
     "XAU/USD": "BUY"
   },
   "bot_signal": {
     "XAU/USD": "BUY"
   },
-  "open_deals": {
-    "00000000-7835-4ea3-0499-3eba0004511e": {
-      "epic": "GOLD",
-      "direction": "BUY",
-      "size": 2.15,
-      "level": 3737.16,
-      "stop": 3674.61,
-      "profit": 3862.04
-    }
-  },
-  "last_cash": 49555.0
+  "open_deals": {},
+  "last_cash": 49496.29
 }

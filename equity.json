@@ -1823,31 +1823,25 @@
    "2026-12-03T11:58:44Z",
    49555.0,
    49550.74
+  ],
+  [
+   "2026-12-04T07:46:34Z",
+   49496.29,
+   49496.29
   ]
  ],
  "mode": "DEMO",
  "currency": "AED",
- "updated": "2026-12-03T11:58:44Z",
+ "updated": "2026-12-04T07:46:34Z",
  "latest": {
-  "balance": 49555.0,
-  "available": 49403.24,
-  "open_pl": -3.32,
-  "equity": 49550.74,
-  "positions": [
-   {
-    "epic": "GOLD",
-    "direction": "BUY",
-    "size": 2.15,
-    "level": 3737.16,
-    "stop": 3674.61,
-    "profit": 3862.04,
-    "upl": -3.32,
-    "created": "2026-12-03T11:58:42.780"
-   }
-  ]
+  "balance": 49496.29,
+  "available": 49496.29,
+  "open_pl": 0,
+  "equity": 49496.29,
+  "positions": []
  },
  "signals": {
-  "updated": "2026-12-03T11:58:39Z",
+  "updated": "2026-12-04T07:46:28Z",
   "items": {
    "XAU/USD": {
     "signal": "BUY",
@@ -1855,16 +1849,16 @@
     "timeframe": "4h",
     "rule": "trend",
     "long_only": true,
-    "candle": "2026-12-03T04:00Z",
-    "close": 3660.2,
-    "ema20": 3640.14,
-    "ema50": 3637.44,
-    "macd_hist": 3.5017,
-    "atr": 31.24,
+    "candle": "2026-12-04T00:00Z",
+    "close": 3689.69,
+    "ema20": 3675.92,
+    "ema50": 3654.69,
+    "macd_hist": 8.4226,
+    "atr": 38.49,
     "stop_atr": 2.0,
     "target_atr": 4.0,
     "risk_pct": 1.0,
-    "action": "opened BUY 2.15 (stop 3674.61, target 3862.04)"
+    "action": "already traded this BUY signal; waits for it to change"
    }
   }
  },
