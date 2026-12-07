@@ -1,12 +1,10 @@
 {
-  "day": "2026-12-04",
-  "start_balance": 49496.32,
+  "day": "2026-12-07",
+  "start_balance": 49496.29,
   "trades_today": 0,
-  "entered": {
-    "XAU/USD": "BUY"
-  },
+  "entered": {},
   "bot_signal": {
-    "XAU/USD": "BUY"
+    "XAU/USD": "WAIT"
   },
   "open_deals": {},
   "last_cash": 49496.29
