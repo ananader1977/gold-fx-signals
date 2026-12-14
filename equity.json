@@ -1878,11 +1878,16 @@
    "2026-12-11T04:15:28Z",
    49496.29,
    49496.29
+  ],
+  [
+   "2026-12-14T07:31:00Z",
+   49496.29,
+   49496.29
   ]
  ],
  "mode": "DEMO",
  "currency": "AED",
- "updated": "2026-12-11T04:15:28Z",
+ "updated": "2026-12-14T07:31:00Z",
  "latest": {
   "balance": 49496.29,
   "available": 49496.29,
@@ -1891,7 +1896,7 @@
   "positions": []
  },
  "signals": {
-  "updated": "2026-12-11T04:15:26Z",
+  "updated": "2026-12-14T07:30:57Z",
   "items": {
    "XAU/USD": {
     "signal": "WAIT",
@@ -1899,12 +1904,12 @@
     "timeframe": "4h",
     "rule": "trend",
     "long_only": true,
-    "candle": "2026-12-11T00:00Z",
-    "close": 3649.55,
-    "ema20": 3747.01,
-    "ema50": 3741.33,
-    "macd_hist": -16.4752,
-    "atr": 43.65,
+    "candle": "2026-12-14T00:00Z",
+    "close": 3703.05,
+    "ema20": 3729.26,
+    "ema50": 3733.1,
+    "macd_hist": 0.7183,
+    "atr": 20.9,
     "stop_atr": 2.0,
     "target_atr": 4.0,
     "risk_pct": 1.0,
